@@ -1,5 +1,7 @@
 # Kanvas board
 
+![A pass on a developer board: cyan cards get done, purple ones get planned, yellow ones need you](assets/kanvas-demo.gif)
+
 Canvas + Kanban for [Obsidian](https://obsidian.md): a canvas becomes a board where **the card color is the state**, and an AI coding agent (Claude Code, Codex CLI, Gemini CLI, or any agent CLI that takes a prompt) takes the cards you color cyan or purple, writes a brief and a plan, does the work on cyan cards, and hands back what needs you in yellow.
 
 Desktop only. Tested on Windows with Obsidian 1.14.5 and Claude Code. The macOS and Linux terminal launch and the other agents are written but untested: reports welcome.
